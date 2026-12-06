@@ -55,7 +55,7 @@ itself with small offline models.
 
 Updates install over the old version and keep your data. They only work if the APK was signed with the same key as the one on your phone.
 
-The on-phone AI models are separate downloads (about 770 MB), imported under **More > Settings > On-phone AI**. They are attached to the [v0.5.0 release of the older S.A.F.E repo](https://github.com/NICTOGEN007/S.A.F.E/releases/tag/mobile-v0.5.0-12021135).
+The on-phone AI models are separate downloads (about 770 MB), imported under **More > Settings > On-phone AI**. They are attached to the [v0.5.0 release](https://github.com/NICTOGEN007/S.A.F.E-mobile/releases/tag/v0.5.0).
 
 ## Build from source
 
