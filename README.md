@@ -1,10 +1,6 @@
 # S.A.F.E mobile
 
-An Android app for your own phone. On the surface it is a study planner:
-timetable, to-do list, news reader. Behind a three-password lock it also keeps
-an encrypted vault, records your lectures on your class timetable, and has an
-assistant you can talk to. The assistant runs on your own PC, or on the phone
-itself with small offline models.
+A fake study planner for real use. The app looks like an ordinary planner (timetable, to-do list, news reader), but it is a private tool for your own phone. Behind a three-password lock it keeps an encrypted vault, records your lectures on your class timetable, and has an assistant you can talk to. The assistant runs on your own PC, or on the phone itself with small offline models. Type the decoy password and you get only the harmless planner.
 
 **Latest build: [v0.5.1](https://github.com/NICTOGEN007/S.A.F.E-mobile/releases/latest)**
 (`SAFE-mobile-0.5.1.apk`, about 30 MB, Android 10 or newer, 64-bit ARM phones).
@@ -13,16 +9,17 @@ itself with small offline models.
 > is meant for your own lectures, with permission.
 
 <p align="center">
-  <img src="docs/screenshots/home.png" width="30%" alt="Home">
-  <img src="docs/screenshots/schedule.png" width="30%" alt="Schedule">
-  <img src="docs/screenshots/todo.png" width="30%" alt="To-do">
+  <img src="docs/screenshots/lock.png" width="23%" alt="Lock screen">
+  <img src="docs/screenshots/home.png" width="23%" alt="Home">
+  <img src="docs/screenshots/schedule.png" width="23%" alt="Schedule">
+  <img src="docs/screenshots/todo.png" width="23%" alt="To-do">
 </p>
 <p align="center">
-  <img src="docs/screenshots/news.png" width="30%" alt="News">
-  <img src="docs/screenshots/ask.png" width="30%" alt="Ask">
-  <img src="docs/screenshots/more.png" width="30%" alt="More">
+  <img src="docs/screenshots/news.png" width="23%" alt="News">
+  <img src="docs/screenshots/ask.png" width="23%" alt="Ask">
+  <img src="docs/screenshots/more.png" width="23%" alt="More">
 </p>
-<p align="center"><sub>Home, Schedule, To-do, News, Ask and More, from the 0.5.1 debug build on an Android emulator with sample data.</sub></p>
+<p align="center"><sub>Lock screen, Home, Schedule, To-do, News, Ask and More, in dark mode, from the 0.5.1 debug build on an Android emulator with sample data.</sub></p>
 
 ## Features
 
