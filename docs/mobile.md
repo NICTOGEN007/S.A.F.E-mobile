@@ -28,7 +28,7 @@ the assistant's memory, reminders and web search work from both.
 ## 1. Set up the server on the GPU PC
 
 ```bash
-git clone https://github.com/NICTOGEN007/S.A.F.E && cd S.A.F.E
+git clone https://github.com/NICTOGEN007/S.A.F.E-mobile && cd S.A.F.E-mobile
 uv venv --python 3.12 venv
 uv pip install -r server/requirements.txt faster-whisper nvidia-cublas-cu12 nvidia-cudnn-cu12
 cp .env.example .env && chmod 600 .env
