@@ -85,4 +85,4 @@ The original PC voice assistant (press Enter, speak, get text) is described in [
 
 Personal project, built and tested mostly on an Android emulator. Phone controls, the on-phone AI on a real phone's GPU, and cloud backup against a real server are not yet tested. Recording and vault metadata (titles, times, file names) sits in a database that isn't encrypted yet. File contents are.
 
-Release APKs are signed with one private key. Keep it safe, because losing it means nobody can update in place.
+Every release APK is signed with the same key. Keep a backup of it: if it is lost, installed copies can no longer be updated in place.
