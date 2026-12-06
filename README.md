@@ -12,6 +12,18 @@ itself with small offline models.
 > Only record people where the law allows it and where they know. The recorder
 > is meant for your own lectures, with permission.
 
+<p align="center">
+  <img src="docs/screenshots/home.png" width="30%" alt="Home">
+  <img src="docs/screenshots/schedule.png" width="30%" alt="Schedule">
+  <img src="docs/screenshots/todo.png" width="30%" alt="To-do">
+</p>
+<p align="center">
+  <img src="docs/screenshots/news.png" width="30%" alt="News">
+  <img src="docs/screenshots/ask.png" width="30%" alt="Ask">
+  <img src="docs/screenshots/more.png" width="30%" alt="More">
+</p>
+<p align="center"><sub>Home, Schedule, To-do, News, Ask and More, from the 0.5.1 debug build on an Android emulator with sample data.</sub></p>
+
 ## Features
 
 | Tab | What it does |
